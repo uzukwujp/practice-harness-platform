@@ -1,5 +1,5 @@
 import express from 'express';
-import itemsService from '../services/itemsService.js';
+import itemsService from '../services/itemsService.mjs';
 
 const router = express.Router();
 

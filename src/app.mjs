@@ -1,6 +1,6 @@
 import express from 'express';
 import cors from 'cors';
-import itemsRoutes from './routes/items.js';
+import itemsRoutes from './routes/items.mjs';
 
 const app = express();
 

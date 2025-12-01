@@ -1,6 +1,6 @@
 import request from 'supertest';
-import app from '../src/app.js';
-import itemsService from '../src/services/itemsService.js';
+import app from '../src/app.mjs';
+import itemsService from '../src/services/itemsService.mjs';
 
 // Mock the itemsService methods
 jest.mock('../src/services/itemsService.js');
